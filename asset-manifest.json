@@ -1,0 +1,42 @@
+{
+  "files": {
+    "main.css": "/mcaproj/static/css/main.361c3368.css",
+    "main.js": "/mcaproj/static/js/main.74c14d83.js",
+    "static/js/453.e4e50470.chunk.js": "/mcaproj/static/js/453.e4e50470.chunk.js",
+    "static/media/p3.jpg": "/mcaproj/static/media/p3.1e4c9aa897494f6b2364.jpg",
+    "static/media/fa-solid-900.ttf": "/mcaproj/static/media/fa-solid-900.2582b0e4bcf85eceead0.ttf",
+    "static/media/fa-brands-400.ttf": "/mcaproj/static/media/fa-brands-400.1815e00441357e01619e.ttf",
+    "static/media/fa-solid-900.woff2": "/mcaproj/static/media/fa-solid-900.2463b90d9a316e4e5294.woff2",
+    "static/media/fa-brands-400.woff2": "/mcaproj/static/media/fa-brands-400.c210719e60948b211a12.woff2",
+    "static/media/fa-regular-400.ttf": "/mcaproj/static/media/fa-regular-400.914997e1bdfc990d0897.ttf",
+    "static/media/hotel1.webp": "/mcaproj/static/media/hotel1.be0a1778ff158a3f33ec.webp",
+    "static/media/p2.webp": "/mcaproj/static/media/p2.f2d37bfcfe887fbdeccc.webp",
+    "static/media/p1.avif": "/mcaproj/static/media/p1.a5663a04114dd3547670.avif",
+    "static/media/logo.png": "/mcaproj/static/media/logo.000376686194eec984da.png",
+    "static/media/fa-regular-400.woff2": "/mcaproj/static/media/fa-regular-400.89999bdf5d835c012025.woff2",
+    "static/media/v1.webp": "/mcaproj/static/media/v1.e0b203702f34fcc3c27b.webp",
+    "static/media/hotel3.avif": "/mcaproj/static/media/hotel3.e533358842d9f35ffed7.avif",
+    "static/media/hotel2.avif": "/mcaproj/static/media/hotel2.7a3003ad585a95ac76bc.avif",
+    "static/media/download.jpg": "/mcaproj/static/media/download.91a16ea0d9e67b4a5e40.jpg",
+    "static/media/h2.avif": "/mcaproj/static/media/h2.f06c478646922da4a44e.avif",
+    "static/media/fa-v4compatibility.ttf": "/mcaproj/static/media/fa-v4compatibility.da94ef451f4969af06e6.ttf",
+    "static/media/i3.svg": "/mcaproj/static/media/i3.1e3eeea62c2d96b6bffb8d7749397b4d.svg",
+    "static/media/i2.svg": "/mcaproj/static/media/i2.92fd95e5fc501d05391a6a1f3141bb68.svg",
+    "static/media/i1.svg": "/mcaproj/static/media/i1.70edf781f0dc9e87d8af7ca0f433e51f.svg",
+    "static/media/fa-v4compatibility.woff2": "/mcaproj/static/media/fa-v4compatibility.ea8f94e1d22e0d35ccd4.woff2",
+    "static/media/logo.svg": "/mcaproj/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "static/media/h4.avif": "/mcaproj/static/media/h4.5d4baa0c001345a6c4c4.avif",
+    "static/media/h6.avif": "/mcaproj/static/media/h6.df2f9fadb73570c6c88c.avif",
+    "static/media/h5.avif": "/mcaproj/static/media/h5.037098cd9e43299acf0e.avif",
+    "static/media/h1.avif": "/mcaproj/static/media/h1.09911f06dfd366c6ffc4.avif",
+    "static/media/h7.avif": "/mcaproj/static/media/h7.45bc955da6006f9e9562.avif",
+    "index.html": "/mcaproj/index.html",
+    "main.361c3368.css.map": "/mcaproj/static/css/main.361c3368.css.map",
+    "main.74c14d83.js.map": "/mcaproj/static/js/main.74c14d83.js.map",
+    "453.e4e50470.chunk.js.map": "/mcaproj/static/js/453.e4e50470.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.361c3368.css",
+    "static/js/main.74c14d83.js"
+  ]
+}
